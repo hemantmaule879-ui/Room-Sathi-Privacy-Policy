@@ -1,0 +1,82 @@
+PRIVACY POLICY FOR ROOM SATHI
+Last Updated: June 13, 2026
+
+Room Sathi ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application Room Sathi (the "Application"). 
+
+Please read this Privacy Policy carefully. By downloading, installing, or using the Application, you agree to the collection and use of information in accordance with this policy. If you do not agree with the terms of this Privacy Policy, please do not access or use the Application.
+
+1. INFORMATION WE COLLECT
+
+We may collect information about you in a variety of ways when you use the Application. The information we may collect includes:
+
+A. Personal Data
+Specifically, personal details you voluntarily provide to us when registering an account, logging in, or creating a listing, including:
+* Name
+* Email Address
+* Profile Picture (if signed in via Google Sign-In)
+* Login credentials (passwords are securely encrypted via Firebase Authentication)
+
+B. User-Generated Content & Property Listings
+Information and files you upload to the Application when posting room or roommate listings:
+* Property Photos (accessed via your device's Camera or Photo Gallery upon permission)
+* Rent, deposit, amenities, and preference descriptions
+* City and neighborhood details (selected manually from a predefined list of cities; we do NOT collect real-time GPS coordinates)
+
+C. Device & Usage Information
+Information automatically collected by our servers or third-party service providers when you access the Application:
+* Device details (such as mobile device model, operating system, and unique device identifiers)
+* App usage statistics, page views, and interactions
+* IP Address
+
+2. HOW WE USE YOUR INFORMATION
+
+We use the information collected to provide, maintain, and improve the Application, including:
+* To facilitate account creation and user authentication.
+* To display and manage your property, room, or roommate listings in the app.
+* To allow prospective roommates or landlords to view your listings.
+* To send you administrative notifications, updates, and push notifications.
+* To deliver relevant advertisements to you via Google AdMob.
+* To prevent fraudulent activity, monitor app performance, and ensure security.
+
+3. THIRD-PARTY SERVICES
+
+The Application integrates third-party services that may collect information used to identify you. These third-party services process data in accordance with their own privacy policies:
+
+* Google Firebase (Authentication, Cloud Firestore, Cloud Storage, and Cloud Messaging): Used for secure login, database storage, property image hosting, and push notifications.
+  - Firebase Privacy Policy: https://firebase.google.com/support/privacy
+* Google Sign-In: Used to simplify authentication and profile retrieval.
+  - Google Privacy Policy: https://policies.google.com/privacy
+* Google AdMob: Used to display personalized or non-personalized advertisements within the app.
+  - Google AdMob Partner Policy: https://policies.google.com/technologies/partner-sites
+
+4. DEVICE PERMISSIONS
+
+To provide listing creation and image uploads, the Application may request access to your device’s features:
+* Camera: Used to take new photos of your room/property to add to listings.
+* Photo Library/Storage: Used to select existing property photos from your gallery.
+* Internet access: Required to connect to Firebase servers and load listings.
+
+You can grant or revoke these permissions at any time through your mobile device's settings.
+
+5. DATA RETENTION AND DELETION REQUESTS (ACCOUNT DELETION)
+
+We retain your personal data and listing content for as long as your account is active or as needed to provide the services. 
+
+Under Google Play policies, you have the right to request the deletion of your account and all associated data at any time.
+* Account Deletion Process: You can delete your account directly inside the Application by navigating to the Profile section and selecting "Delete Account."
+* Manual Deletion Request: If you are unable to delete it through the app, you may request data deletion by contacting us at: [INSERT_YOUR_SUPPORT_EMAIL]. Upon verification, we will permanently delete your authentication record, user profile, and all active listings from Firebase within 7 days.
+
+6. CHILDREN'S PRIVACY
+
+Our Application is not intended for use by children under the age of 13. We do not knowingly collect personal information from children under 13. If we discover that a child under 13 has provided us with personal information, we will immediately delete this data from our servers.
+
+7. CHANGES TO THIS PRIVACY POLICY
+
+We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last Updated" date at the top. You are advised to review this Privacy Policy periodically for any changes.
+
+8. CONTACT US
+
+If you have any questions or suggestions about this Privacy Policy, please contact us at:
+
+* Email: [INSERT_YOUR_SUPPORT_EMAIL]
+* Address: [INSERT_YOUR_BUSINESS_ADDRESS_OR_CITY]
